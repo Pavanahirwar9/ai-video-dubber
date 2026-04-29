@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+celery[redis]
+redis
+boto3
+requests
+google-cloud-texttospeech
+pydantic-settings
